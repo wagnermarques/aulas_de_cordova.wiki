@@ -5,10 +5,51 @@
 
   #+BEGIN_SRC example
 
-C:\Users\Admin>node
-> console.log("asdf")
-asdf
-undefined
->
+C:\Users\Admin>npm -version
+5.6.0
+
+C:\Users\Admin>node -version
+node: bad option: -version
+
+C:\Users\Admin>node -v
+v8.11.2
+
+C:\Users\Admin>npm -v
+5.6.0
+
+C:\Users\Admin>
+
 #+End_src
-* 
+
+
+* Agora Instale o Cordova e o Ionic
+
+https://ionicframework.com/docs/intro/installation/
+
+#+BEGIN_SRC example
+npm install -g ionic cordova
+
+
+C:\Users\Admin>npm install -g ionic cordova
+npm WARN notice [SECURITY] tunnel-agent has the following vulnerability: 1 moderate. Go here for more details: https://nodesecurity.io/advisories?search=tunnel-agent&vers
+ion=0.4.3 - Run `npm i npm@latest -g` to upgrade your npm version, and then `npm audit` to get more info.
+npm WARN notice [SECURITY] open has the following vulnerability: 1 critical. Go here for more details: https://nodesecurity.io/advisories?search=open&version=0.0.5 - Run
+`npm i npm@latest -g` to upgrade your npm version, and then `npm audit` to get more info.
+npm WARN notice [SECURITY] lodash has the following vulnerability: 1 low. Go here for more details: https://nodesecurity.io/advisories?search=lodash&version=3.10.1 - Run
+`npm i npm@latest -g` to upgrade your npm version, and then `npm audit` to get more info.
+npm WARN notice [SECURITY] hoek has the following vulnerability: 1 moderate. Go here for more details: https://nodesecurity.io/advisories?search=hoek&version=2.16.3 - Run
+ `npm i npm@latest -g` to upgrade your npm version, and then `npm audit` to get more info.
+C:\Users\Admin\AppData\Roaming\npm\cordova -> C:\Users\Admin\AppData\Roaming\npm\node_modules\cordova\bin\cordova
+C:\Users\Admin\AppData\Roaming\npm\ionic -> C:\Users\Admin\AppData\Roaming\npm\node_modules\ionic\bin\ionic
+npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@1.2.4 (node_modules\ionic\node_modules\fsevents):
+npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@1.2.4: wanted {"os":"darwin","arch":"any"} (current: {"os":"win32","arch":"x64"})
+
++ cordova@8.0.0
++ ionic@3.20.0
+added 681 packages in 156.713s
+
+C:\Users\Admin>
+
+#+END_SRC
+
+
