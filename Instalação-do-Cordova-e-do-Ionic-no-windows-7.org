@@ -52,4 +52,90 @@ C:\Users\Admin>
 
 #+END_SRC
 
+* Criando um projeto cordova de teste
 
+#+BEGIN_SRC example
+
+C:\Users\Admin>cordova create c:\Users\Admin\AppDeTeste br.edu.eteczl AppDeTeste
+? May Cordova anonymously report usage statistics to improve the tool over time? Yes
+
+Thanks for opting into telemetry to help us improve cordova.
+Creating a new cordova project.
+
+C:\Users\Admin>cd c:\Users\Admin\AppData
+
+c:\Users\Admin\AppData>dir
+ O volume na unidade C não tem nome.
+ O Número de Série do Volume é 9227-CF9E
+
+ Pasta de c:\Users\Admin\AppData
+
+08/06/2018  20:07    <DIR>          Local
+16/05/2018  21:54    <DIR>          LocalLow
+08/06/2018  20:22    <DIR>          Roaming
+               0 arquivo(s)              0 bytes
+               3 pasta(s)   251.092.193.280 bytes disponíveis
+
+c:\Users\Admin\AppData>
+#+END_SRC
+
+
+Agora um primeiro aplicativo ionic. 
+O ionic instala mais alguns recursos que depois a gente vai aprender sobre eles.
+#+BEGIN_SRC example
+
+c:\Users\Admin\AppData>ionic start ionicHelloWorld blank
+V Downloading and extracting blank starter - done!
+
+? Would you like to integrate your new app with Cordova to target native iOS and Android? Yes
+V Personalizing ionic.config.json and package.json - done!
+> ionic integrations enable cordova --quiet
+V Downloading integration cordova - done!
+V Copying integrations files to project - done!
+[OK] Added cordova integration!
+
+Installing dependencies may take several minutes.
+
+  *   IONIC  DEVAPP  *
+
+ Speed up development with the Ionic DevApp, our fast, on-device testing mobile app
+
+  -     Test on iOS and Android without Native SDKs
+  -     LiveReload for instant style and JS updates
+
+ ?-->    Install DevApp: https://bit.ly/ionic-dev-app    <--
+
+> npm i
+V Running command - done!
+> git init
+
+  *   IONIC  PRO  *
+
+ Supercharge your Ionic development with the Ionic Pro SDK
+
+  -     Track runtime errors in real-time, back to your original TypeScript
+  -     Push remote updates and skip the app store queue
+
+Learn more about Ionic Pro: https://ionicframework.com/products
+
+? Install the free Ionic Pro SDK and connect your app? Yes
+
+-----------------------------------
+
+> npm i --save -E @ionic/pro
+V Running command - done!
+> ionic link
+[ERROR] Oops, sorry! You'll need to log in:
+
+             ionic login
+
+        You can create a new account by signing up:
+
+             ionic signup
+
+
+
+c:\Users\Admin\AppData>
+
+
+#+END_SRC
